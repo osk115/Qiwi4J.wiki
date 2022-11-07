@@ -1,2 +1,9 @@
 ![](https://i.imgur.com/ijYk04Z.png)
-## Qiwi4J Wiki
+# Qiwi4J Wiki
+
+[Главная страница](https://github.com/osk115/Qiwi4J/wiki)
+
+## Установка
+[Подключение библиотеки к проекту](https://github.com/osk115/Qiwi4J/wiki/Подключение-к-проекту)
+* [Подключение в Intellij IDEA](https://github.com/osk115/Qiwi4J/wiki/Подключение-к-проекту#добавление-библиотеки-в-intellij-idea)
+* [Подключение в Eclipse](https://github.com/osk115/Qiwi4J/wiki/Подключение-к-проекту#добавление-библиотеки-в-eclipse-ide)
