@@ -7,3 +7,6 @@
 [Подключение библиотеки к проекту](https://github.com/osk115/Qiwi4J/wiki/Подключение-к-проекту)
 * [Подключение в Intellij IDEA](https://github.com/osk115/Qiwi4J/wiki/Подключение-к-проекту#добавление-библиотеки-в-intellij-idea)
 * [Подключение в Eclipse](https://github.com/osk115/Qiwi4J/wiki/Подключение-к-проекту#добавление-библиотеки-в-eclipse-ide)
+
+## Использование
+[Инициализация клиента](https://github.com/osk115/Qiwi4J/wiki/Инициализация-клиента)
