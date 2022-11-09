@@ -17,7 +17,7 @@
 * [Получение информации о платеже](https://github.com/osk115/Qiwi4J/wiki/Доступные-методы#получение-информации-о-платеже)
 * [Отмена платежа](https://github.com/osk115/Qiwi4J/wiki/Доступные-методы#отмена-платежа)
 
-[Классы и возвращаемые объекты]()
-* [PaymentForm]()
-* [Bill]()
-* [BillInfo]()
+[Классы и возвращаемые объекты](https://github.com/osk115/Qiwi4J/wiki/Классы-и-возвращаемые-объекты)
+* [PaymentForm](https://github.com/osk115/Qiwi4J/wiki/Классы-и-возвращаемые-объекты#paymentform)
+* [Bill](https://github.com/osk115/Qiwi4J/wiki/Классы-и-возвращаемые-объекты#bill)
+* [BillInfo](https://github.com/osk115/Qiwi4J/wiki/Классы-и-возвращаемые-объекты#billinfo)
