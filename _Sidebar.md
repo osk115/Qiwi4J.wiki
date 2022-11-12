@@ -25,6 +25,5 @@
   * [Валюта счета (`BillAmount.Currency`)](https://github.com/osk115/Qiwi4J/wiki/Классы-и-возвращаемые-объекты#валюта-счета-billamountcurrency)
 * [BillCustomer](https://github.com/osk115/Qiwi4J/wiki/Классы-и-возвращаемые-объекты#billcustomer)
 * [BillRecipient](https://github.com/osk115/Qiwi4J/wiki/Классы-и-возвращаемые-объекты#billrecipient)
-  * [Доступные поля](https://github.com/osk115/Qiwi4J/wiki/Классы-и-возвращаемые-объекты#доступные-поля-5)
 * [BillStatus](https://github.com/osk115/Qiwi4J/wiki/Классы-и-возвращаемые-объекты#billstatus)
   * [Статус счета (`BillStatus.Value`)](https://github.com/osk115/Qiwi4J/wiki/Классы-и-возвращаемые-объекты#статус-счета-billstatusvalue)
