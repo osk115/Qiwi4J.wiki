@@ -28,5 +28,7 @@
 * [BillStatus](https://github.com/osk115/Qiwi4J/wiki/Классы-и-возвращаемые-объекты#billstatus)
   * [Статус счета (`BillStatus.Value`)](https://github.com/osk115/Qiwi4J/wiki/Классы-и-возвращаемые-объекты#статус-счета-billstatusvalue)
 
-[CustomFields (Настраиваемые поля)]()
-* [Персонализация окна платежа]()
+[CustomFields (Настраиваемые поля)](https://github.com/osk115/Qiwi4J/wiki/CustomFields#customfields-настраиваемые-поля)
+* [Персонализация окна платежа (`themeCode`)](https://github.com/osk115/Qiwi4J/wiki/CustomFields#персонализация-окна-оплаты-themecode)
+  * [Создание стиля (Темы)](https://github.com/osk115/Qiwi4J/wiki/CustomFields#создание-стиля-темы)
+  * [Создание платежей с персонализацией](https://github.com/osk115/Qiwi4J/wiki/CustomFields#создание-платежей-с-персонализацией)
