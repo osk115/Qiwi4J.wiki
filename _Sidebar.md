@@ -1,4 +1,4 @@
-![](https://i.imgur.com/ijYk04Z.png)
+![](https://i.imgur.com/DAFeQHC.png)
 # Qiwi4J Wiki
 
 [Главная страница](https://github.com/osk115/Qiwi4J/wiki)
